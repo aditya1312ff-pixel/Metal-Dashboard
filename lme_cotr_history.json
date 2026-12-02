@@ -3210,6 +3210,62 @@
           "commNetPct": -5.747532957952188
         }
       }
+    },
+    {
+      "date": "2026-11-27",
+      "metals": {
+        "zinc": {
+          "oi": 346804,
+          "ifLong": 169442.39,
+          "ifShort": 180083.37,
+          "fundLong": 94859.98,
+          "fundShort": 66984.34,
+          "ofLong": 23295.07,
+          "ofShort": 14323.61,
+          "commLong": 59172.33,
+          "commShort": 85500.25,
+          "fundNet": 27875.64,
+          "commNet": -26327.92,
+          "ifNet": -10640.979999999981,
+          "ofNet": 8971.46,
+          "fundNetPct": 8.037865768560916,
+          "commNetPct": -7.591584872146803
+        },
+        "copper": {
+          "oi": 427439,
+          "ifLong": 215687.78,
+          "ifShort": 204993.33,
+          "fundLong": 41821.2,
+          "fundShort": 39987.08,
+          "ofLong": 12340.26,
+          "ofShort": 7960.13,
+          "commLong": 157547.07,
+          "commShort": 175001.73,
+          "fundNet": 1834.1199999999953,
+          "commNet": -17454.660000000003,
+          "ifNet": 10694.450000000012,
+          "ofNet": 4380.13,
+          "fundNetPct": 0.42909514574009283,
+          "commNetPct": -4.083544084653016
+        },
+        "aluminium": {
+          "oi": 966453,
+          "ifLong": 537644.74,
+          "ifShort": 507090.13,
+          "fundLong": 140912,
+          "fundShort": 74511.91,
+          "ofLong": 40567.81,
+          "ofShort": 18921.44,
+          "commLong": 247328.3,
+          "commShort": 367455.28,
+          "fundNet": 66400.09,
+          "commNet": -120126.98000000004,
+          "ifNet": 30554.609999999986,
+          "ofNet": 21646.37,
+          "fundNetPct": 6.8704934435507985,
+          "commNetPct": -12.4296763526007
+        }
+      }
     }
   ]
 }
