@@ -1,6 +1,6 @@
 {
-  "Cu_basis": null,
-  "Zn_basis": 2,
+  "Cu_basis": -35,
+  "Zn_basis": 0,
   "Al_basis": 85,
   "Cu_premium": 285,
   "Zn_premium": 126,
