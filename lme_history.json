@@ -51135,6 +51135,39 @@
         "live": 2565,
         "cancelled": 840
       }
+    },
+    {
+      "date": "2026-12-09",
+      "copper": {
+        "total": 336525,
+        "live": 300125,
+        "cancelled": 36400
+      },
+      "aluminium": {
+        "total": 209700,
+        "live": 197425,
+        "cancelled": 12275
+      },
+      "nickel": {
+        "total": 280938,
+        "live": 216744,
+        "cancelled": 64194
+      },
+      "lead": {
+        "total": 238650,
+        "live": 216000,
+        "cancelled": 22650
+      },
+      "zinc": {
+        "total": 148075,
+        "live": 139675,
+        "cancelled": 8400
+      },
+      "tin": {
+        "total": 3440,
+        "live": 2670,
+        "cancelled": 770
+      }
     }
   ]
 }
