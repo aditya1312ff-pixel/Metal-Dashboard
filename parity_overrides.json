@@ -2,7 +2,7 @@
   "Cu_basis": -44,
   "Zn_basis": 17,
   "Al_basis": 70,
-  "Cu_premium": 285,
+  "Cu_premium": null,
   "Zn_premium": 30,
   "Al_premium": 85,
   "Cu_dutyPct": 0,
